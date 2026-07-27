@@ -1,0 +1,9 @@
+body{margin:0;font-family:Arial,sans-serif;color:#333}
+.hero{height:100vh;background:#222 url('../images/hero.jpg') center/cover no-repeat;position:relative}
+.overlay{position:absolute;inset:0;background:rgba(0,0,0,.45);display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;text-align:center}
+nav{position:absolute;top:0;width:100%;display:flex;justify-content:space-between;padding:20px;box-sizing:border-box;color:#fff}
+nav ul{display:flex;gap:20px;list-style:none}
+.btn{background:#b08d57;color:#fff;padding:14px 24px;text-decoration:none;border-radius:6px}
+.features{padding:60px 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.cards div{padding:20px;border:1px solid #ddd;border-radius:10px}
